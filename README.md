@@ -1,23 +1,16 @@
-# Гитара (DJ) для FreakRating
+# Мод: гитара (DJ)
 
-Основано на оригинальном моде: https://github.com/Dm5Xia9/freakrating-dj
+Основан на https://github.com/Dm5Xia9/freakrating-dj
 
-Включены актуальный `guitar-player.js` (без эмуляции клавиш) и оптимизированный `dj-hud.js`.
+## Как поставить
 
-## Установка
+1. Скачай **только** файл `mods/guitar.js`.
+2. Положи его в папку `mods` рядом со `start.bat`:
+   ```
+   FreakRating-Client-Mods\mods\guitar.js
+   ```
+3. Перезапусти `start.bat`.
 
-1. Установи чистый лаунчер: https://github.com/dhshfhd2-bot/FreakRating-Launcher
-2. Скопируй `mods/guitar.js` в папку `mods` рядом с `FreakRating.exe`.
-3. Перезапусти лаунчер.
+Больше ничего копировать не нужно: мод сам скачивает `dj-hud.js`, `guitar-player.js` и песни с GitHub (они лежат в папке `mods` этого репозитория).
 
-Больше ничего собирать не нужно — мод сам загрузит код и песни с GitHub.
-
-## Сборка из исходников (по желанию)
-
-Если хочешь встроить гитару прямо в лаунчер, положи этот репозиторий рядом с клонированным `FreakRating-Launcher` и запусти:
-
-```powershell
-.\install.ps1
-```
-
-Ссылка на оригинальный лаунчер: https://github.com/Egorrko/freakrating-client
+Чтобы удалить — удали `guitar.js` из папки `mods`.
