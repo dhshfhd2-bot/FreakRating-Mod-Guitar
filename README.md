@@ -17,3 +17,7 @@
 3. Готовый установщик с гитарой появится в `FreakRating-Launcher\release\FreakRating-Setup-0.4.1.exe`.
 
 Ссылка на оригинальный лаунчер: https://github.com/Egorrko/freakrating-client
+
+
+---
+Создано при участии OpenCode.
