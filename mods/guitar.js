@@ -7,7 +7,7 @@
   window.__frGuitarMod = true;
 
   const UP = 'https://raw.githubusercontent.com/Dm5Xia9/freakrating-dj/main/';
-  const OUR = 'https://raw.githubusercontent.com/dhshfhd2-bot/FreakRating-Mod-Guitar/main/mods/';
+  const OUR = 'https://raw.githubusercontent.com/dhshfhd2-bot/FreakRating-Mod-Guitar/main/runtime/';
   const text = async (u) => (await fetch(u, { cache: 'force-cache' })).text();
   const binary = async (u) => (await fetch(u, { cache: 'force-cache' })).arrayBuffer();
 
