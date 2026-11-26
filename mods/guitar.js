@@ -2,6 +2,7 @@
 // Никакой сборки из исходников не нужно: код и песни грузятся с GitHub.
 (() => {
   'use strict';
+  try {
   if (window.__frGuitarMod) return;
   window.__frGuitarMod = true;
 
@@ -52,4 +53,5 @@
   const start = () => setTimeout(() => boot().catch((e) => console.error('[mod:guitar]', e)), 1500);
   if (typeof requestIdleCallback === 'function') requestIdleCallback(start, { timeout: 30000 });
   else start();
+  } catch (e) { console.error('[mod:guitar] TOP', e); }
 })()
